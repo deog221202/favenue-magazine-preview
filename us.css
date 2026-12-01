@@ -1,0 +1,401 @@
+/* FAVENUE MAGAZINE — US edition overrides
+   Fashion Times-proportioned header (≈120px logo row + ≈50px nav), all type in black */
+
+:root{--red:#000;--stone:#000}
+body, body *{color:#000 !important}
+::placeholder{color:#000 !important;opacity:.55}
+.logo b{color:#000}
+
+/* ---------- header (Fashion Times proportions) ---------- */
+.mast{border-bottom:1px solid #d9d5ce;background:#fff}
+.mast-top{grid-template-columns:1fr auto 1fr;align-items:center;height:118px;padding-top:0;padding-bottom:0}
+.mast-left{flex-direction:row;align-items:center;gap:18px}
+.mast-left .date{font:400 14px var(--sans);letter-spacing:.02em;font-style:normal}
+.wordmark{font-size:clamp(34px,4.1vw,60px);line-height:1;white-space:nowrap;letter-spacing:-.03em}
+.logo .mag{font-weight:300;letter-spacing:.01em}
+.mast-right{gap:22px}
+.textlink{font:400 15px var(--sans);letter-spacing:.06em;text-transform:uppercase}
+.textlink:hover{text-decoration:underline;text-underline-offset:4px}
+.msearch{display:none}
+.secnav{border-top:2px solid #000;position:relative}
+.secnav ul{height:50px;gap:clamp(18px,2.6vw,42px)}
+.secnav a{font:400 15px/1 var(--sans);letter-spacing:.04em}
+.secnav a::after{background:#000;height:1px}
+.navsearch{position:absolute;right:var(--pad);top:50%;transform:translateY(-50%);display:flex}
+.sticky .logo{font-size:22px;white-space:nowrap}
+.drawer{background:#fff;border-right:1px solid #000}
+.drawer .logo{font-size:24px}
+
+/* ---------- buttons & links: black type only ---------- */
+.btn.solid{background:#fff;border:1px solid #000}
+.btn.solid:hover{background:#fff;border-color:#000;text-decoration:underline;text-underline-offset:4px}
+.cta:hover{color:#000}
+.credit{display:none}
+
+/* ---------- former dark sections become light so type stays black ---------- */
+.ticker{background:#fff;border-top:1px solid #000;border-bottom:1px solid #000}
+.ticker .sign{background:#fff;border:1.5px solid #000}
+
+.split{background:var(--bone)}
+
+.map{background:var(--bone);border:1px solid #000}
+.map svg g[stroke] line{stroke:rgba(0,0,0,.14)}
+.map svg #streets line{stroke:rgba(0,0,0,.07)}
+.map svg line[stroke-dasharray]{stroke:rgba(0,0,0,.45)}
+.map svg line[stroke-width="1.5"]{stroke:rgba(0,0,0,.3)}
+.map svg line[stroke="#e12731"]{stroke:#000}
+.map svg circle{fill:#000}
+.map svg rect{stroke:rgba(0,0,0,.5)}
+.map svg text{fill:#000}
+
+.bleed{height:auto;color:#000}
+.bleed img{position:static;height:min(82vh,780px)}
+.bleed::after{display:none}
+.bleed .q{position:static;padding:34px var(--pad) 10px;max-width:none}
+.bleed .q blockquote{max-width:1100px}
+
+.letter{background:var(--bone);border-top:1px solid #000}
+.letter form{border-bottom-color:#000}
+
+.progress{background:#000}
+.endmark{background:#000}
+
+/* ---------- mobile ---------- */
+@media (max-width:900px){
+  .mast-top{height:76px;grid-template-columns:auto 1fr auto}
+  .mast-left .date,.textlink{display:none}
+  .msearch{display:flex}
+  .wordmark{font-size:clamp(22px,6.4vw,40px);text-align:center}
+  .navsearch{display:none}
+  .secnav ul{height:46px}
+  .secnav a{font-size:14px}
+  .bleed img{height:auto;aspect-ratio:4/5}
+}
+
+/* magazine cover masthead + footer mark */
+.cover .logo{font-size:20cqw;line-height:.86}
+.cover .logo .mag{display:block;font-size:.19em;font-weight:500;letter-spacing:.62em;padding-left:.62em;margin-top:.35em}
+.cover .num{top:calc(6% + 24cqw)}
+.bigmark{font-size:clamp(70px,20.5vw,300px);letter-spacing:-.045em}
+
+/* =====================  COVER v2  ===================== */
+.cover-v2{background:#b9b3ac}
+.cover-v2 img{transform:scale(1.3);transform-origin:50% 100%}
+.cover-v2 .c-top{position:absolute;top:3%;left:5%;right:5%;display:flex;justify-content:space-between;font:600 1.9cqw/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;padding-bottom:1.6cqw;border-bottom:1px solid #000;z-index:2}
+.cover-v2 .logo{top:7.2%;font-size:20.2cqw;line-height:.84;z-index:2}
+.cover-v2 .logo .mag{display:block;font-size:.17em;font-weight:500;letter-spacing:.9em;padding-left:.9em;margin-top:.5em}
+.cover-v2 .c-left,.cover-v2 .c-right{position:absolute;top:35%;z-index:2;display:flex;flex-direction:column;gap:5.2cqw}
+.cover-v2 .c-left{left:5%;width:25%}
+.cover-v2 .c-right{right:5%;width:23%;text-align:right}
+.cover-v2 b{display:block;font:800 4.6cqw/.95 var(--sans);font-stretch:88%;text-transform:uppercase;letter-spacing:-.01em}
+.cover-v2 i{display:block;font:italic 400 6.4cqw/.95 var(--serif);letter-spacing:-.02em}
+.cover-v2 small{display:block;font:500 1.75cqw/1.35 var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-top:1.3cqw}
+.cover-v2 .n{display:block;font:800 15cqw/.78 var(--sans);font-stretch:80%;letter-spacing:-.04em;margin-bottom:.8cqw}
+.cover-v2 .c-bottom{position:absolute;left:5%;right:5%;bottom:4%;display:flex;justify-content:space-between;align-items:flex-end;z-index:2}
+.cover-v2 .big{font:800 8.4cqw/.9 var(--sans);font-stretch:85%;text-transform:uppercase;letter-spacing:-.025em}
+.cover-v2 .big i{display:inline;font-size:1.12em;text-transform:none;font-weight:400}
+.cover-v2 .barcode{display:flex;flex-direction:column;align-items:center;background:#fff;padding:1.2cqw 1.4cqw .9cqw;gap:.6cqw}
+.cover-v2 .bars{display:block;width:12cqw;height:6.5cqw;background:repeating-linear-gradient(90deg,#000 0 1px,transparent 1px 3px,#000 3px 5px,transparent 5px 6px,#000 6px 7px,transparent 7px 10px)}
+.cover-v2 .price{font:600 1.5cqw/1 var(--sans);letter-spacing:.1em}
+
+.cover-v2 img{transform:scale(1.17)}
+.cover-v2 .c-right{width:27%}
+.cover-v2 .c-left{width:27%}
+@media (max-width:900px){
+  .sticky .btn{display:none}
+  .sticky .logo{font-size:19px;margin-right:auto;margin-left:14px}
+}
+
+/* =====================  BLACK HEADER (Vogue Business style)  ===================== */
+.topbar,.mast,.sticky{background:#000}
+.topbar *,.mast *,.sticky *{color:#fff !important}
+.topbar{display:flex;justify-content:center;align-items:center;gap:28px;height:36px;border-bottom:1px solid rgba(255,255,255,.35);font:400 13.5px var(--sans);letter-spacing:.03em}
+.topbar a{text-transform:uppercase;letter-spacing:.06em}
+.topbar a:hover{text-decoration:underline;text-underline-offset:3px}
+.mast{border-bottom:0}
+.mast-top{height:96px}
+.mast-left{gap:0}
+.pill{display:inline-block;background:#fff;padding:6px 10px 5px;font:500 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.mast .pill,.sticky .pill{color:#000 !important}
+.pill.dark{background:#000;color:#fff !important}
+.logo.stack{display:inline-flex;flex-direction:column;align-items:center;line-height:.86;letter-spacing:-.035em}
+.wordmark.stack{font-size:clamp(34px,3.9vw,56px)}
+.logo.stack .mag{font-weight:700;font-size:.38em;letter-spacing:.16em;margin-top:.12em;padding-left:.16em}
+.mast-right{gap:24px}
+.mast-right .icon{width:21px;height:21px}
+.menu-btn{display:inline-flex;align-items:center;gap:10px;font:500 15px var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.ham{display:inline-flex;flex-direction:column;gap:4px;width:17px}
+.ham i{display:block;height:1.5px;background:currentColor}
+.mast .ham i,.sticky .ham i{background:#fff}
+.secnav{border-top:1px solid rgba(255,255,255,.35);border-bottom:1px solid rgba(255,255,255,.35)}
+.secnav ul{height:48px;gap:clamp(18px,2.2vw,34px)}
+.secnav a{font:400 15px/1 var(--sans);letter-spacing:.07em;text-transform:uppercase}
+.secnav a::after{background:#fff}
+.navsearch{display:none}
+.sticky{border-bottom:1px solid rgba(255,255,255,.35)}
+.sticky .wrap{height:54px}
+.sticky .logo{font-size:20px}
+.sticky ul{gap:22px}
+.sticky ul a{font:400 12.5px var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.sticky .menu-btn{font-size:13px}
+
+/* =====================  MENU PANEL (Vogue style)  ===================== */
+.drawer{left:auto;right:0;width:min(560px,100%);background:#fff;border:0;transform:translateX(100%);padding:0 0 40px;overflow-y:auto;display:block;z-index:120;box-shadow:-20px 0 60px rgba(0,0,0,.18)}
+.drawer.open{transform:none}
+.d-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:110;opacity:0;pointer-events:none;transition:opacity .3s}
+body.menu-open{overflow:hidden}
+body.menu-open .d-overlay{opacity:1;pointer-events:auto}
+.d-head{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;border-bottom:1px solid #e3e0da;position:sticky;top:0;background:#fff;z-index:2}
+.d-head .logo{font-size:30px}
+.d-actions{display:flex;align-items:center;gap:18px}
+.d-x{font-size:34px;line-height:1;font-weight:300}
+.d-main{list-style:none;padding:10px 28px 0}
+.drawer li a,.drawer .acc>button{display:flex;width:100%;justify-content:space-between;align-items:center;font:500 18px/1 var(--sans) !important;letter-spacing:.07em;text-transform:uppercase;padding:15px 0;text-align:left}
+.drawer .acc>button:hover,.drawer li a:hover{text-decoration:underline;text-underline-offset:4px}
+.pm{position:relative;width:18px;height:18px}
+.pm::before,.pm::after{content:"";position:absolute;background:#000;left:0;right:0;top:50%;height:1.5px;transform:translateY(-50%)}
+.pm::after{transform:translateY(-50%) rotate(90deg);transition:transform .25s}
+.acc.on .pm::after{transform:translateY(-50%) rotate(0)}
+.chev{font-size:28px;line-height:.6;font-weight:300;transition:transform .25s}
+.acc.on .chev{transform:rotate(90deg)}
+.acc>ul{list-style:none;max-height:0;overflow:hidden;transition:max-height .35s ease;padding-left:16px;border-left:1px solid #000;margin-left:2px}
+.acc.on>ul{max-height:640px;margin-bottom:8px}
+.drawer .acc>ul a{font:400 15px/1 var(--sans) !important;letter-spacing:.05em;padding:11px 0;text-transform:none}
+.drawer .shop>ul a{text-transform:uppercase;letter-spacing:.08em;font-size:14px !important}
+.d-more{font:500 18px var(--sans);letter-spacing:.07em;text-transform:uppercase;padding:44px 28px 4px;opacity:.55}
+.d-sub{padding-top:0}
+.d-util{list-style:none;padding:36px 28px 0}
+.drawer .d-util a{font:400 17px/1 var(--sans) !important;text-transform:none;letter-spacing:.02em;justify-content:flex-start;gap:12px;padding:13px 0}
+.d-util .icon{width:20px;height:20px}
+
+/* =====================  COVER v3: new model, bigger title  ===================== */
+.cover-v2 img{transform:scale(1.1);object-position:50% 50%}
+.cover-v2 .logo .mag{font-size:.235em;font-weight:600;letter-spacing:.78em;padding-left:.78em;margin-top:.42em}
+
+/* =====================  MOBILE  ===================== */
+@media (max-width:900px){
+  .topbar{font-size:11.5px;gap:14px;height:34px}
+  .topbar span{display:none}
+  .mast-top{height:72px;grid-template-columns:1fr auto 1fr}
+  .mast-left .pill{font-size:10.5px;padding:5px 7px 4px}
+  .wordmark.stack{font-size:30px}
+  .mast-right{gap:14px}
+  .mast-right .hide-m{display:none}
+  .menu-btn{font-size:0;gap:0}
+  .secnav ul{height:44px;justify-content:flex-start}
+  .secnav a{font-size:13.5px}
+  .sticky .menu-btn{font-size:0}
+  .sticky .logo{font-size:18px;margin:0}
+  .sticky .wrap{justify-content:space-between}
+  .drawer{width:100%}
+  .d-head{padding:14px 20px}
+  .d-head .logo{font-size:24px}
+  .d-main,.d-util{padding-left:20px;padding-right:20px}
+  .d-more{padding-left:20px}
+}
+.drawer ul{margin-top:0}
+.acc>ul{margin-top:0}
+.chev{width:22px;height:22px;transition:transform .25s}
+.acc.on .chev{transform:rotate(90deg)}
+
+/* =====================  VOGUE-STYLE ARTICLE ROWS  ===================== */
+.vrow{padding-top:20px;padding-bottom:56px}
+.vrow-title{font:300 30px/1 var(--sans);letter-spacing:.02em;text-transform:uppercase;text-align:center;padding:22px 0;border-top:1px solid #d9d5ce;border-bottom:1px solid #d9d5ce;margin-bottom:28px}
+.vgrid4{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.vlatest{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:44px;align-items:start}
+.vgrid3{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 28px}
+.vcard .ph{aspect-ratio:4/3;overflow:hidden;background:#e6e2dc;margin-bottom:18px}
+.vcard .ph img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.vcard:hover .ph img{transform:scale(1.04)}
+.vcard .kicker{font:500 13px var(--sans);letter-spacing:.14em;margin-bottom:10px}
+.vcard h3{font:400 21px/1.28 var(--sans);letter-spacing:-.005em;margin-bottom:14px}
+.vcard:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.vcard .byline{font:500 12.5px var(--sans);letter-spacing:.16em;margin-bottom:5px}
+.vcard time{font:400 14px var(--sans)}
+.vpromo{border:1px solid #000;padding:20px;position:sticky;top:80px}
+.vpromo .kicker{text-align:center;margin-bottom:14px}
+.vpromo .ph{display:block;aspect-ratio:4/5;overflow:hidden;margin-bottom:16px}
+.vpromo h3{font:800 26px/1 var(--sans);letter-spacing:-.02em;text-transform:uppercase}
+.vpromo .pdek{font:400 15px/1.5 var(--serif);margin:10px 0 14px}
+.vpromo ul{list-style:none;border-top:1px solid #000;margin-bottom:18px}
+.vpromo li a{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #d9d5ce;font:500 12.5px var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.vpromo li a:hover{text-decoration:underline}
+.vpromo .btn{width:100%;justify-content:center}
+@media (max-width:1180px){.vgrid4{grid-template-columns:repeat(2,1fr)}.vlatest{grid-template-columns:1fr}.vpromo{position:static;display:grid;grid-template-columns:200px 1fr;gap:0 24px}.vpromo .ph{grid-row:span 5;margin:0}.vpromo .kicker{text-align:left}}
+@media (max-width:900px){.vgrid3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.vgrid4,.vgrid3{grid-template-columns:1fr}.vrow-title{font-size:24px}.vpromo{display:block}.vpromo .ph{margin-bottom:16px}}
+
+/* header logo -15% */
+.wordmark.stack{font-size:clamp(29px,3.315vw,47.6px)}
+@media (max-width:900px){.wordmark.stack{font-size:25.5px}}
+
+/* Subscribe pill in FAVENUE red */
+.mast .pill,.drawer .pill{background:#e12731 !important;color:#fff !important}
+.mast .pill:hover,.drawer .pill:hover{background:#c41f28 !important}
+
+/* =====================  HERO LEFT: Vogue-style image cards  ===================== */
+.hero{grid-template-columns:300px minmax(0,1fr) 380px;gap:36px}
+.lcards{display:flex;flex-direction:column;gap:34px}
+.lcard{display:block;text-align:center}
+.lcard .ph{aspect-ratio:1/1;overflow:hidden;background:#e6e2dc;margin-bottom:16px}
+.lcard .ph img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.lcard:hover .ph img{transform:scale(1.04)}
+.lcard .kicker{font:500 13px var(--sans);letter-spacing:.14em;margin-bottom:10px}
+.lcard h3{font:400 21px/1.26 var(--sans);letter-spacing:-.005em;margin-bottom:12px}
+.lcard:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.lcard .byline{font:500 12px/1.6 var(--sans);letter-spacing:.16em}
+@media (max-width:1180px){
+  .hero{grid-template-columns:minmax(0,1fr) 360px}
+  .lcards{grid-column:1/-1;order:3;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+}
+@media (max-width:560px){.lcards{grid-template-columns:1fr}}
+.lcards h3{border-bottom:0;padding-bottom:0;font-style:normal}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.lcards{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.lcards{grid-template-columns:1fr}}
+
+/* hero: equal column heights — center photo fills the row */
+.hero{align-items:stretch}
+.hero-img{position:relative}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%}
+@media (min-width:901px){.hero-img{aspect-ratio:auto;min-height:640px}}
+
+/* =====================  AFTER DARK package (Vogue Business style)  ===================== */
+.after{padding-top:56px}
+.after-grid{display:grid;grid-template-columns:1.45fr 1fr 1fr;gap:32px;align-items:stretch}
+.feat{position:relative;display:block;background:#000;overflow:hidden;min-height:760px}
+.feat,.feat *{color:#fff !important}
+.bgtype{position:absolute;inset:0;padding:10px 0 0 4%;display:flex;flex-direction:column;font:300 clamp(40px,4.6vw,72px)/1.02 var(--sans);letter-spacing:-.02em;text-transform:uppercase;white-space:nowrap;pointer-events:none}
+.bgtype span{opacity:.9}
+.bgtype span:nth-child(n+4){opacity:.22}
+.fimg{position:absolute;left:11%;right:11%;top:27%;bottom:21%;overflow:hidden}
+.fimg img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.feat:hover .fimg img{transform:scale(1.03)}
+.ftxt{position:absolute;left:6%;right:6%;bottom:4%;text-align:center}
+.ftxt .tag{display:inline-block;background:#000;padding:6px 10px;font:500 13px var(--sans);letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.ftxt h3{font:400 clamp(30px,2.8vw,42px)/1.1 var(--sans);letter-spacing:-.01em;margin-bottom:12px}
+.feat:hover .ftxt h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.ftxt .byline{font:500 12px var(--sans);letter-spacing:.16em;margin-bottom:6px}
+.ftxt time{font:400 14px var(--sans)}
+.acol{display:flex;flex-direction:column;gap:30px}
+.acol .vcard + .vcard,.acol .vcard + .apromo{border-top:1px solid #000;padding-top:30px}
+.vcard.tall .ph{aspect-ratio:3/4}
+.apromo{border-top:1px solid #000;padding-top:26px;text-align:left}
+.apromo .kicker{margin-bottom:10px}
+.apromo h4{font:800 26px/1 var(--sans);letter-spacing:-.02em;text-transform:uppercase;margin-bottom:10px}
+.apromo p{font:400 15px/1.5 var(--serif);margin-bottom:16px}
+.apromo .btn{width:100%;justify-content:center}
+@media (max-width:1180px){.after-grid{grid-template-columns:1fr 1fr}.feat{grid-column:1/-1;min-height:720px}}
+@media (max-width:640px){.after-grid{grid-template-columns:1fr}.feat{min-height:600px}.bgtype{font-size:38px}.fimg{left:7%;right:7%;top:30%;bottom:24%}}
+.apromo p.kicker{font:500 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.acol .vcard.tall{flex:1;display:flex;flex-direction:column}
+.acol .vcard.tall .ph{flex:1;aspect-ratio:auto;min-height:380px;position:relative}
+.acol .vcard.tall .ph img{position:absolute;inset:0}
+@media (max-width:640px){.acol .vcard.tall .ph{aspect-ratio:3/4;flex:none;min-height:0}}
+
+/* =====================  MAGAZINES + NEWSLETTER (L'Officiel style)  ===================== */
+.mags{display:grid;grid-template-columns:1fr 1fr;margin-top:40px}
+.mags,.mags *{color:#fff !important}
+.mags-l{background:#1f1f1f;padding:70px 48px 80px}
+.mags-r{background:#2a2a2a;padding:70px clamp(28px,6vw,110px) 80px}
+.mags h2{font:400 40px/1 var(--sans);letter-spacing:-.01em;text-align:center;margin-bottom:46px}
+.mcovers{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:640px;margin:0 auto}
+.mcover p{font:500 11.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;text-align:center;margin-top:12px;opacity:.85}
+.mc{position:relative;aspect-ratio:3/4;overflow:hidden;container-type:inline-size;box-shadow:0 18px 40px -18px rgba(0,0,0,.8)}
+.mc img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.mcover:hover .mc img{transform:scale(1.04)}
+.mc .mlogo{position:absolute;top:5%;left:0;right:0;text-align:center;font:800 19cqw/.86 var(--sans);letter-spacing:-.035em;color:#000 !important}
+.mc .mlogo small{display:block;font-size:.24em;font-weight:600;letter-spacing:.7em;padding-left:.7em;margin-top:.35em;color:#000 !important}
+.mc .mline{position:absolute;left:7%;bottom:6%;font:800 9cqw/.92 var(--sans);text-transform:uppercase;letter-spacing:-.02em;color:#000 !important}
+.nl{display:flex;flex-direction:column;gap:26px;max-width:520px;margin:0 auto}
+.nl input[type=text],.nl input[type=email]{background:none;border:0;border-bottom:1.5px solid #fff;padding:10px 0;font:400 18px var(--sans);outline:none}
+.nl input::placeholder{color:#fff !important;opacity:.55}
+.chk{display:grid;grid-template-columns:22px 1fr;gap:14px;align-items:start;font:400 15px/1.55 var(--sans);cursor:pointer}
+.chk input{width:20px;height:20px;margin-top:2px;accent-color:#fff}
+.chk a{text-decoration:underline;text-underline-offset:3px}
+.nl button{align-self:center;background:#fff;color:#000 !important;font:600 15px var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:14px 26px}
+.nl button:hover{background:#e12731;color:#fff !important}
+
+/* =====================  FOOTER (GQ style)  ===================== */
+footer.gqfoot{background:#000;padding:70px 0 50px}
+.gqfoot,.gqfoot *{color:#fff !important}
+.gq-top{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:48px;padding-bottom:56px;border-bottom:1px solid #444}
+.gq-about .logo{font-size:40px;align-items:flex-start;margin-bottom:26px}
+.gq-about .logo .mag{padding-left:0}
+.gq-about p{font:400 17px/1.6 var(--sans);max-width:440px}
+.social{display:flex;gap:30px;margin-top:42px}
+.social svg{width:30px;height:30px}
+.social a:hover{opacity:.7}
+.gq-col h5{font:700 14px var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-bottom:22px}
+.gq-col li{list-style:none;font:600 16px/2.25 var(--sans)}
+.gq-col a:hover{text-decoration:underline;text-underline-offset:3px}
+.gq-bottom{display:grid;grid-template-columns:1fr auto;gap:28px 40px;padding-top:44px;align-items:center}
+.gq-legal{display:flex;flex-wrap:wrap;gap:8px 14px;font:600 15px var(--sans)}
+.gq-legal span{opacity:.6}
+.gq-legal a:hover{text-decoration:underline}
+.gq-country{border:1px solid #555;padding:14px 26px;font:400 18px var(--sans)}
+.gq-copy{grid-column:1/-1;font:400 14px/1.6 var(--sans);opacity:.75}
+@media (max-width:900px){
+  .mags{grid-template-columns:1fr}
+  .mags-l,.mags-r{padding:54px 22px 60px}
+  .mags h2{font-size:32px;margin-bottom:32px}
+  .mcovers{gap:14px}
+  .gq-top{grid-template-columns:1fr 1fr}
+  .gq-about{grid-column:1/-1}
+  .gq-bottom{grid-template-columns:1fr}
+  .gq-country{justify-self:start}
+}
+@media (max-width:560px){.gq-top{grid-template-columns:1fr}.social{gap:22px}}
+.mc .mline.light{color:#fff !important;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+
+/* =====================  TITLES: FAVENUE store type (Archivo SemiBold 600, normal width)  ===================== */
+.hed,.cover-v2 b,.cover-v2 .big,.cover-v2 .n,.vpromo h3,.apromo h4,.dlist h3,.dlist .n,.toc h2,.sec-head h2,.report .hed,.living .hed,.guide-copy .hed,.letter .hed,.map .label .hed,.art-head .hed,.mc .mline{font-weight:600 !important;font-stretch:100% !important}
+.hed{letter-spacing:-.012em;line-height:1.04}
+.hero-copy .hed{line-height:1.02}
+.art-head .hed{line-height:1.02}
+.cover-v2 b{letter-spacing:0}
+.cover-v2 .big{letter-spacing:-.01em}
+.cover-v2 .n{letter-spacing:-.02em}
+.dlist h3{letter-spacing:.005em}
+.vpromo h3,.apromo h4{letter-spacing:-.005em}
+.mc .mline{letter-spacing:-.005em}
+
+/* =====================  RED ACCENTS restored (FAVENUE #E12731)  ===================== */
+:root{--red:#e12731}
+.logo b.f,.mlogo b.f{color:#e12731 !important;font-weight:inherit}
+.red,.kicker .red,.vcard .kicker,.lcard .kicker,.card .kicker,.report li p.kicker,.dlist .n,.dlist .tag,.toc li .pg,.addr .where span,.ticker i,.ticker .sign b,.most li::before{color:#e12731 !important}
+.cover-v2 .big i,.cover-v2 .c-left i:first-of-type{color:#e12731 !important}
+.secnav a::after{background:#e12731}
+.map svg line[stroke="#e12731"]{stroke:#e12731}
+.map svg circle{fill:#e12731}
+.map svg text[fill="#e12731"]{fill:#e12731}
+.progress,.endmark{background:#e12731}
+.cta{border-bottom-color:#000}
+.cta:hover,.vcard:hover h3,.lcard:hover h3{color:#e12731 !important}
+.ftxt .tag{color:#fff !important}
+.feat .ftxt .tag{background:#e12731}
+.wm{display:block;white-space:nowrap}
+.cover-v2 .logo b.f,.mc .mlogo b.f{display:inline;font:inherit;letter-spacing:inherit;text-transform:none}
+
+/* no red in logo F or cover italics */
+.logo b.f,.mlogo b.f{color:inherit !important}
+.cover-v2 .big i,.cover-v2 .c-left i:first-of-type{color:inherit !important}
+
+/* Designers to Know: smaller numbers aligned with names */
+.dlist li{grid-template-columns:44px 1fr;gap:8px}
+.dlist .n{font-size:22px !important;line-height:1.05 !important;letter-spacing:0}
+
+/* tighter headline tracking (Dazed-style) */
+.hed,.hero-copy .hed,.art-head .hed,.sec-head h2,.toc h2,.report .hed,.living .hed,.guide-copy .hed,.map .label .hed{letter-spacing:-.04em !important}
+.hed em,.sec-head h2 em,.toc h2 em{letter-spacing:-.02em !important}
+.cover-v2 b,.cover-v2 .big,.mc .mline,.dlist h3,.vpromo h3,.apromo h4,.ftxt h3,.mags h2{letter-spacing:-.03em !important}
+.cover-v2 .big i,.cover-v2 i{letter-spacing:-.02em !important}
+.vcard h3,.lcard h3,.card h3{letter-spacing:-.015em !important}
+
+/* mini covers: align model head heights just under the masthead */
+.mcover .mc img{object-position:50% 40% !important;transform-origin:50% 100%}
+.mcover:nth-child(1) .mc img{transform:scale(1.13)}
+.mcover:nth-child(2) .mc img{transform:scale(1.11)}
+.mcover:nth-child(3) .mc img{transform:scale(1.25)}
+.mcover:nth-child(1):hover .mc img{transform:scale(1.16)}
+.mcover:nth-child(2):hover .mc img{transform:scale(1.14)}
+.mcover:nth-child(3):hover .mc img{transform:scale(1.28)}
