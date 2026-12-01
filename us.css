@@ -426,3 +426,9 @@ footer.gqfoot{background:#000;padding:70px 0 50px}
 .duo-item .ph{aspect-ratio:2/3;overflow:hidden;margin-bottom:18px}
 .lcard h3 a,.vcard h3 a,.card h3 a,.duo-item h3 a{font:inherit !important;letter-spacing:inherit !important}
 .lcard h3 a:hover,.vcard h3 a:hover,.card h3 a:hover,.duo-item h3 a:hover{text-decoration:underline !important;text-decoration-thickness:1px !important;text-underline-offset:4px !important}
+
+/* no hover lines anywhere, no red on hover */
+.lcard h3 a:hover,.vcard h3 a:hover,.card h3 a:hover,.duo-item h3 a:hover,.feat:hover .ftxt h3,.latest a:hover{text-decoration:none !important}
+.secnav a::after{display:none !important}
+.cta:hover{color:inherit !important}
+.vcard:hover h3,.lcard:hover h3,.card:hover h3{color:inherit !important}
