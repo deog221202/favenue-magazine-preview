@@ -441,3 +441,12 @@ footer.gqfoot{background:#000;padding:70px 0 50px}
 #living .fimg{bottom:27%}
 #living .ftxt h3{font-size:clamp(28px,2.5vw,38px)}
 @media (max-width:640px){.acol .vcard.tall > .phl{flex:none}.acol .vcard.tall > .phl .ph{aspect-ratio:3/4;min-height:0}#living .fimg{bottom:30%}}
+
+/* Magazines + Newsletter: full-bleed background, content aligned to site width */
+@media (min-width:901px){
+  .mags{background:linear-gradient(90deg,#1f1f1f 50%,#2a2a2a 50%);padding-left:max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)));padding-right:max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)))}
+  .mags-l{padding-left:0;padding-right:48px}
+  .mags-r{padding-right:0;padding-left:clamp(28px,5vw,90px)}
+  .mcovers{margin:0;max-width:none}
+}
+@media (min-width:901px){.mags-l,.mags-r{background:transparent !important}}
